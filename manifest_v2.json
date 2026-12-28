@@ -1,0 +1,43 @@
+{
+  "item": {
+    "id": "979826212216",
+    "restype": "watchface",
+    "name": "Re:Zero 爱蜜莉雅昼夜切换",
+    "description": "专为小米手环 10 Pro（336×480）打造的《从零开始的异世界生活》爱蜜莉雅昼夜自动切换免费同人表盘。采用像素级轮廓锁定光影方案，白天（10:00–19:59）呈现雪域晴空，夜晚（20:00–09:59）自动切换为深邃极光夜景，搭配深海磨砂玻璃卡片、Montserrat 清晰数字、实时步数、心率与气温（支持负温与无心率 -- 占位）。",
+    "preview": [
+      "media/preview-01.png",
+      "media/preview-02.png",
+      "media/preview-03-ip.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "HlameMastar",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "1",
+      "file_name": "downloads/EmiliaDayNight.face",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1",
+          "content": "首个正式版本发布，适配小米手环 10 Pro，支持雪域白天/极光黑夜自动切换、步数、心率与实时气温显示。"
+        }
+      ]
+    }
+  },
+  "ext": {
+    "i18n": {
+      "en": {
+        "name": "Re:Zero Emilia Day & Night",
+        "description": "Free fan-made Emilia Day/Night auto-switching watchface for Xiaomi Smart Band 10 Pro (336x480), seamlessly transitioning between snowy daylight and aurora night with frosted glass stat cards."
+      }
+    }
+  }
+}
